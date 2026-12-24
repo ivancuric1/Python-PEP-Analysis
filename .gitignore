@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Ruff
+.ruff_cache/
+
+# Downloaded repository
+data/
+
+# Generated results
+results/
+
+# Visual Studio Code
+.vscode/
