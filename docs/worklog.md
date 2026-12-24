@@ -85,3 +85,40 @@ Ispravnost konfiguracije provjerena je naredbama:
 ruff check .
 ruff format --check .
 ```
+
+## 6. Prvi Git commit
+
+Kreiran je prvi commit i lokalni repozitorij povezan je
+s GitHub repozitorijem.
+
+Pokrenute naredbe:
+
+```powershell
+git status
+git add .
+git commit -m "Initialize project structure and configuration"
+git remote add origin https://github.com/ivancuric1/Python-PEP-Analysis.git
+git push -u origin main
+```
+
+## 7. Kloniranje PEP repozitorija
+
+Kloniran je službeni Python PEP repozitorij s potpunom Git povijesti.
+
+Pokrenute naredbe:
+
+```powershell
+git clone https://github.com/python/peps.git data/peps
+git -C data/peps rev-parse HEAD
+$pepCommit = git -C data/peps rev-parse HEAD
+git -C data/peps checkout --detach $pepCommit
+git -C data/peps status
+git -C data/peps rev-parse --is-shallow-repository
+```
+
+Fiksirani commit: e003f7d714e00bf9432f4caffe9b7f8e3a69282d
+
+Commit je fiksiran radi ponovljivosti rezultata analize.
+Identifikator commita spremljen je u README.md, report.md
+i main.py.
+
