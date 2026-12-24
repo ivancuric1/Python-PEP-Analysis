@@ -122,3 +122,49 @@ Commit je fiksiran radi ponovljivosti rezultata analize.
 Identifikator commita spremljen je u README.md, report.md
 i main.py.
 
+Kreiran je drugi Git commit.
+
+```powershell
+git add .
+git commit -m "Pin Python PEP repository commit"
+git push
+```
+
+## 8. Analiza dionika i PEP procesa 
+
+- Proučeni su službeni dokumenti PEP 1 i PEP 13.
+- Identificirani su glavni dionici i njihove uloge.
+- Analiziran je način donošenja odluka.
+- Opisana je promjena modela upravljanja Pythonom.
+- Analizirane su vrste i statusi PEP prijedloga.
+- Opisan je životni ciklus PEP prijedloga.
+- Objašnjena je razlika između statusa Rejected i Withdrawn.
+- Proučena je dokumentacija Python Developer's Guide.
+- Popunjeno je prvo poglavlje datoteke docs/report.md.
+- Korišteni izvori evidentirani su u datoteci docs/links.md.
+
+Za PEP dokumente korištene su poveznice na fiksirani commit
+kako bi izvori odgovarali verziji repozitorija koja se analizira.
+
+Izvršene su provjere kvalitete i formatiranja koda:
+
+```powershell
+ruff check .
+ruff format --check .
+```
+
+Pronađena je nepravilnost u formatiranju datoteke src/main.py,
+koja je ispravljena naredbom:
+
+```powershell
+ruff format .
+```
+
+Ponovno su pokrenute provjere:
+
+```powershell
+ruff check .
+ruff format --check .
+```
+
+Obje provjere uspješno su prošle.
