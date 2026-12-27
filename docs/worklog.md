@@ -168,3 +168,33 @@ ruff format --check .
 ```
 
 Obje provjere uspješno su prošle.
+
+
+## 9. Implementacija parsera
+
+Pregledana je struktura PEP datoteka i njihovih zaglavlja.
+Pronađeno je ukupno 749 PEP datoteka.
+U zapisu autora i polja Resolution uočene su razlike.
+U datoteci src/parser.py implementirane su funkcije za 
+učitavanja PEP datoteka i čitanje zaglavlja.
+Za dohvaćanje podataka korištene su Git naredbe ls-tree
+i show kako bi se čitali podaci iz fiksiranog commita.
+Parser je povezan s datotekom src/main.py.
+
+Program je pokrenut naredbom:
+```powershell
+python src/main.py
+```
+
+Učitano je 749 PEP datoteka.
+Radi provjere učitani su podaci prvih pet prijedloga.
+
+Pokrenute su naredbe:
+
+```powershell
+ruff format src/
+ruff check .
+ruff format --check .
+```
+
+Obje provjere uspješno su prošle.
