@@ -137,6 +137,44 @@ Izvor:
 
 ## 2. Proces u podacima
 
+### 2.1. Priprema i čišćenje podataka
+
+Učitano je ukupno 749 PEP dokumenata.
+Iz svakog dokumenta učitani su broj, naslov, autori, status, vrsta i datum nastanka.
+Nisu pronađena nedostajuća polja niti neispravni datumi. 
+PEP 401 ima status April Fool, zbog toga je isključen iz analize.
+Za daljnju analizu preostalo je 748 PEP dokumenata.
+
+#### Čišćenje imena autora
+
+Uklonjene su e-mail adrese i nepotrebni razmaci.
+Ispravljeni su različiti zapisi imena istih autora.
+
+Napravljene su sljedeće ispravke:
+
+- Uklonjene su e-mail adrese iz 705 PEP-ova.
+- Ispravljeno je ime Marc-André Lemburg u 1 PEP-u.
+- Ispravljeno je ime Seth Michael Larson u 2 PEP-a.
+- Uklonjen je dvostruki razmak kod imena Mark Williams u 1 PEP-u.
+- Uklonjen je nastavak Jr. iz imena Fred L. Drake u 2 PEP-a.
+- Izostavljen je autor iz 1 PEP-a jer se radi o grupi ljudi.
+
+Imena istih autora spojena su nakon provjere njihovih e-mail adresa.
+PEP 13 nema navedenog pojedinačnog autora, nego
+Pythonov razvojni tim i zajednicu. Zbog toga njegov autor nije uključen u statistiku autora.
+Broj različitih zapisa autora smanjen je s 374 na 370.
+Moguće je da postoje još neki različiti zapisi imena istih autora koji nisu pronađeni.
+Izvorni PEP dokumenti nisu mijenjani.
+
+Ručno su provjereni sljedeći PEP dokumenti:
+
+- [PEP 401](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0401.rst) - provjera statusa April Fool!
+- [PEP 100](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0100.rst) i [PEP 733](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0733.rst) - provjera imena Marc-André Lemburg
+- [PEP 761](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0761.rst) i [PEP 770](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0770.rst) - provjera imena Seth Michael Larson
+- [PEP 571](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0571.rst) - provjera imena Mark Williams
+- [PEP 160](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0160.rst) i [PEP 205](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0205.rst) - provjera imena Fred L. Drake
+- [PEP 13](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0013.rst) - provjera autora
+
 ## 3. Praćenje jedne promjene
 
 ## 4. Tumačenje

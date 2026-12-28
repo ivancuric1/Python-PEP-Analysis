@@ -198,3 +198,55 @@ ruff format --check .
 ```
 
 Obje provjere uspješno su prošle.
+
+
+## 10. Čišćenje podataka
+
+U datoteku src/parser.py dodane su funkcije za provjeru i čišćenje podataka.
+Provjerena su nedostajuća polja, statusi, datumi i imena autora.
+Učitano je 749 PEP dokumenata. PEP 401 isključen je
+iz analize jer ima status April Fool!
+Uklonjene su e-mail adrese i nepotrebni razmaci.
+Ispravljeni su različiti zapisi imena istih autora.
+
+Za ručnu provjeru korištene su naredbe:
+
+```powershell
+git -C data/peps show e003f7d714e00bf9432f4caffe9b7f8e3a69282d:peps/pep-0401.rst
+
+git --no-pager -C data/peps grep -n -E "Marc-Andr.*Lemburg" e003f7d714e00bf9432f4caffe9b7f8e3a69282d -- peps/
+
+git --no-pager -C data/peps grep -n -E "Seth (Michael )?Larson" e003f7d714e00bf9432f4caffe9b7f8e3a69282d -- peps/
+
+git --no-pager -C data/peps grep -n "Mark  Williams" e003f7d714e00bf9432f4caffe9b7f8e3a69282d -- peps/
+
+git --no-pager -C data/peps grep -n -F "Jr." e003f7d714e00bf9432f4caffe9b7f8e3a69282d -- peps/
+
+git --no-pager -C data/peps grep -n "The Python core team and community" e003f7d714e00bf9432f4caffe9b7f8e3a69282d -- peps/
+```
+
+Kod spremanja rezultata u tekstualnu datoteku pojavio se
+problem s prikazom posebnih znakova.
+
+Problem je riješen korištenjem UTF-8 kodiranja:
+
+```powershell
+[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+python -X utf8 src/main.py | Out-File -Encoding utf8 results-check.txt
+Get-Content results-check.txt -Encoding UTF8 -TotalCount 40
+```
+
+Nakon čišćenja preostalo je 748 PEP dokumenata.
+Broj različitih zapisa autora smanjen je s 374 na 370.
+Rezultati čišćenja zapisani su u docs/report.md,
+a korišteni izvori dodani su u docs/links.md.
+
+Kod je provjeren naredbama:
+
+```powershell
+ruff format .
+ruff check .
+ruff format --check .
+```
+
+Provjere su prošle bez grešaka.

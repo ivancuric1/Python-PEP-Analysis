@@ -19,6 +19,9 @@
 - Datum pristupa: 24.12.2026.
 - Svrha: Analiza modela upravljanja Pythonom, ovlasti
   Steering Councila i načina donošenja odluka.
+  
+- Ponovni pristup: 28.12.2026.
+- Dodatna svrha: Provjera autora PEP-a 13.
 
 ## 4. Python Developer's Guide - Responsibilities
 
@@ -32,3 +35,39 @@
 - Datum pristupa: 24.12.2026.
 - Svrha: Analiza procesa implementacije, pregleda koda,
   testiranja i dokumentiranja promjena.
+
+  ## PEP 401
+
+- URL: https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0401.rst
+- Datum pristupa: 28.12.2026.
+- Svrha: Provjera statusa April Fool!
+
+## PEP 100 i PEP 733
+
+- URL:
+  - https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0100.rst
+  - https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0733.rst
+- Datum pristupa: 28.12.2026.
+- Svrha: Provjera imena Marc-André Lemburg.
+
+## PEP 761 i PEP 770
+
+- URL:
+  - https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0761.rst
+  - https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0770.rst
+- Datum pristupa: 28.12.2026.
+- Svrha: Provjera imena Seth Michael Larson.
+
+## PEP 571
+
+- URL: https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0571.rst
+- Datum pristupa: 28.12.2026.
+- Svrha: Provjera imena Mark Williams.
+
+## PEP 160 i PEP 205
+
+- URL:
+  - https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0160.rst
+  - https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0205.rst
+- Datum pristupa: 28.12.2026.
+- Svrha: Provjera imena Fred L. Drake.
