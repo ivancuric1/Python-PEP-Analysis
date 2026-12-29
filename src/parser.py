@@ -29,6 +29,7 @@ def run_git(repo_path, args):
         capture_output=True,
         text=True,
         encoding="utf-8",
+        errors="replace",
         check=True,
     )
 

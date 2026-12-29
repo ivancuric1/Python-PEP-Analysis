@@ -71,3 +71,25 @@
   - https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0205.rst
 - Datum pristupa: 28.12.2026.
 - Svrha: Provjera imena Fred L. Drake.
+
+## Analiza vremena do odluke
+
+- [PEP 572](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0572.rst)
+  - Datum pristupa: 29.12.2026.
+  - Svrha: provjera prihvaćanja prijedloga.
+
+- [PEP 825](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0825.rst)
+  - Datum pristupa: 29.12.2026.
+  - Svrha: provjera privremenog prihvaćanja.
+
+- [PEP 100](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0100.rst)
+  - Datum pristupa: 29.12.2026.
+  - Svrha: provjera nedostajućeg datuma prihvaćanja.
+
+- [PEP 666](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0666.rst)
+  - Datum pristupa: 29.12.2026.
+  - Svrha: provjera nedostajućeg datuma odbijanja.
+
+- [PEP 346](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0346.rst)
+  - Datum pristupa: 29.12.2026.
+  - Svrha: provjera nedostajućeg datuma povlačenja.

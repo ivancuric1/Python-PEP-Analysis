@@ -1,6 +1,6 @@
 from pathlib import Path
-from analysis import analyze_statuses
 
+from analysis import analyze_decision_times, analyze_statuses
 from parser import (
     check_author_changes,
     check_author_names,
@@ -46,6 +46,7 @@ def main():
     check_author_names(cleaned)
 
     analyze_statuses(cleaned)
+    analyze_decision_times(cleaned, REPO_PATH, PEP_COMMIT)
 
 
 if __name__ == "__main__":

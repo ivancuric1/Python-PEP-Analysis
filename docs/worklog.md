@@ -286,5 +286,37 @@ ruff format .
 ruff check .
 ruff format --check .
 ```
-
 Sve provjere prošle su bez grešaka.
+
+
+## 12. Analiza vremena do odluke
+
+Dodane su funkcije za dohvaćanje povijesti statusa i izračun vremena do odluke.
+
+Git povijest pregledana je naredbom:
+
+```powershell
+git --no-pager -C data/peps log --follow --format="COMMIT %H %as" -p -G "^Status:" e003f7d714e00bf9432f4caffe9b7f8e3a69282d -- peps/pep-0572.rst
+```
+
+Istom naredbom provjereni su i PEP-ovi 100, 825, 666 i 346.
+
+Tijekom izvršavanja pojavio se UnicodeDecodeError.
+Problem je riješen dodavanjem errors="replace" u funkciju run_git().
+
+Dodano je prikazivanje napretka tijekom analize.
+Nakon ručne provjere PEP-a 825 metoda je proširena na status Provisional.
+
+Program je ponovno pokrenut naredbom:
+
+```powershell
+python -X utf8 src/main.py
+```
+
+Od 597 odabranih prijedloga pronađeno je 467 datuma odluke, dok je 130 izostavljeno iz izračuna.
+
+Prosječno vrijeme do odluke:
+
+- Accepted: 244,13 dana
+- Rejected: 875,56 dana
+- Withdrawn: 1446,38 dana

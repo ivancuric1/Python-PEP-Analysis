@@ -194,6 +194,85 @@ Najviše prijedloga ima status Final, a najmanje Provisional.
 Odbijen je 131 prijedlog, dok je povučeno 75 prijedloga.
 Odbijenih prijedloga ima 56 više nego povučenih.
 
+### 2.3. Analiza vremena do donošenja odluke
+
+Vrijeme do odluke izračunato je kao razlika između datuma
+nastanka PEP-a i datuma promjene statusa u Git povijesti.
+
+Prijedlozi su podijeljeni u tri skupine:
+
+- Accepted: statusi Accepted, Final i Provisional.
+- Rejected: status Rejected.
+- Withdrawn: status Withdrawn.
+
+Tražen je prvi zabilježeni prijelaz u odgovarajući status.
+Za prihvaćene prijedloge tražen je prijelaz u Accepted
+ili Provisional.
+
+Početni status bez zabilježene promjene i negativna
+trajanja nisu korišteni za određivanje datuma odluke.
+
+Od 748 prijedloga, 597 je odabrano za analizu,
+dok je 151 izostavljen zbog trenutnog statusa.
+
+#### Prihvaćeni prijedlozi
+
+- Broj prijedloga: 391
+- Pronađen datum: 267
+- Nedostaje datum: 124
+- Prosjek: 244,13 dana
+- Medijan: 104 dana
+- Minimum: 0 dana
+- Maksimum: 3819 dana
+
+#### Odbijeni prijedlozi
+
+- Broj prijedloga: 131
+- Pronađen datum: 127
+- Nedostaje datum: 4
+- Prosjek: 875,56 dana
+- Medijan: 327 dana
+- Minimum: 1 dan
+- Maksimum: 7761 dan
+
+#### Povučeni prijedlozi
+
+- Broj prijedloga: 75
+- Pronađen datum: 73
+- Nedostaje datum: 2
+- Prosjek: 1446,38 dana
+- Medijan: 763 dana
+- Minimum: 3 dana
+- Maksimum: 8658 dana
+
+#### Ručna provjera
+
+- PEP 572: prihvaćen nakon 133 dana.
+- PEP 825: privremeno prihvaćen nakon 204 dana.
+- PEP 100: prvi pronađeni status je Final.
+- PEP 666: prvi pronađeni status je Rejected.
+- PEP 346: prvi pronađeni status je Withdrawn.
+
+Kod posljednja tri prijedloga nije bilo moguće
+pouzdano utvrditi datum odluke.
+
+#### Zaključak i ograničenja
+
+Prihvaćeni prijedlozi imaju najkraće, a povučeni
+najduže prosječno vrijeme do odluke.
+Od 597 prijedloga, za 467 je pronađen datum odluke,
+dok je 130 izostavljeno iz izračuna.
+Najviše datuma nedostaje kod prihvaćenih prijedloga,
+što može utjecati na rezultate usporedbe.
+
+Izvori:
+
+- [PEP 572](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0572.rst)
+- [PEP 825](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0825.rst)
+- [PEP 100](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0100.rst)
+- [PEP 666](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0666.rst)
+- [PEP 346](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0346.rst)
+
 
 ## 3. Praćenje jedne promjene
 
