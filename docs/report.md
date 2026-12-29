@@ -175,6 +175,26 @@ Ručno su provjereni sljedeći PEP dokumenti:
 - [PEP 160](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0160.rst) i [PEP 205](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0205.rst) - provjera imena Fred L. Drake
 - [PEP 13](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0013.rst) - provjera autora
 
+### 2.2. Analiza statusa PEP prijedloga
+
+Analizirani su statusi 748 PEP prijedloga.
+
+- Final: 377 (50,40 %)
+- Rejected: 131 (17,51 %)
+- Withdrawn: 75 (10,03 %)
+- Draft: 53 (7,09 %)
+- Active: 37 (4,95 %)
+- Deferred: 36 (4,81 %)
+- Superseded: 25 (3,34 %)
+- Accepted: 13 (1,74 %)
+- Provisional: 1 (0,13 %)
+
+Najviše prijedloga ima status Final, a najmanje Provisional.
+
+Odbijen je 131 prijedlog, dok je povučeno 75 prijedloga.
+Odbijenih prijedloga ima 56 više nego povučenih.
+
+
 ## 3. Praćenje jedne promjene
 
 ## 4. Tumačenje

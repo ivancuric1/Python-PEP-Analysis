@@ -1,4 +1,5 @@
 from pathlib import Path
+from analysis import analyze_statuses
 
 from parser import (
     check_author_changes,
@@ -43,6 +44,8 @@ def main():
 
     print("\nPopis autora:")
     check_author_names(cleaned)
+
+    analyze_statuses(cleaned)
 
 
 if __name__ == "__main__":

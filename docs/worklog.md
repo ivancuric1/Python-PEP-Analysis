@@ -250,3 +250,41 @@ ruff format --check .
 ```
 
 Provjere su prošle bez grešaka.
+
+
+## 11. Analiza statusa PEP prijedloga
+
+U datoteku src/analysis.py dodana je funkcija za
+brojanje PEP prijedloga prema statusu i računanje postotaka.
+Funkcija je povezana s glavnim programom u src/main.py.
+
+Program je pokrenut naredbom:
+
+```powershell
+python src/main.py
+```
+
+Za prikaz samo rezultata analize korištene su naredbe:
+
+```powershell
+[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+python -X utf8 src/main.py | Select-Object -Last 10
+```
+
+Provjereno je da je zbroj svih statusa jednak broju
+PEP dokumenata nakon čišćenja (748).
+
+Najviše prijedloga ima status Final (377).
+Odbijen je 131 prijedlog, a povučeno je 75 prijedloga.
+
+Rezultati su zapisani u docs/report.md.
+
+Kod je provjeren naredbama:
+
+```powershell
+ruff format .
+ruff check .
+ruff format --check .
+```
+
+Sve provjere prošle su bez grešaka.
