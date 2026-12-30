@@ -320,3 +320,38 @@ Prosječno vrijeme do odluke:
 - Accepted: 244,13 dana
 - Rejected: 875,56 dana
 - Withdrawn: 1446,38 dana
+
+## 13. Analiza autora i promjene upravljanja
+
+U datoteku `analysis.py` dodane su funkcije za analizu
+autora, novih autora po godinama i promjene upravljanja.
+
+Pronađeno je 370 različitih autora, čija se imena
+ukupno pojavljuju 1168 puta u PEP prijedlozima.
+Izračunat je udio najaktivnijih autora i broj autora
+koji su sudjelovali u samo jednom prijedlogu.
+Za analizu novih autora korištena je godina nastanka prvog PEP-a svakog autora.
+Dodatno je provjeren PEP 248 zbog datuma nastanka iz 1996. godine.
+
+Korištene naredbe:
+
+```powershell
+git --no-pager -C data/peps grep -n -E "^Created:.*1996" e003f7d714e00bf9432f4caffe9b7f8e3a69282d -- peps/
+
+git --no-pager -C data/peps show e003f7d714e00bf9432f4caffe9b7f8e3a69282d:peps/pep-0248.rst | Select-Object -First 60
+```
+
+Utvrđeno je da je dokument nastao prije uvođenja PEP procesa pa je izvorni datum zadržan.
+Za analizu promjene upravljanja uspoređena su razdoblja od 2011. do 2017. i od 2019. do 2025.
+Nove funkcije povezane su s datotekom `main.py` i zasebno testirane.
+Dobiveni rezultati dodani su u poglavlja 2.4 i 2.5 izvještaja.
+
+Pokrenut je cijeli program i potvrđeno je da svi
+rezultati odgovaraju prethodnim analizama.
+
+```powershell
+python -X utf8 src/main.py
+ruff format .
+ruff check .
+git diff --check
+```

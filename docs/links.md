@@ -93,3 +93,9 @@
 - [PEP 346](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0346.rst)
   - Datum pristupa: 29.12.2026.
   - Svrha: provjera nedostajućeg datuma povlačenja.
+
+  ### PEP 248
+
+- URL: https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0248.rst
+- Datum pristupa: 30.12.2026.
+- Svrha: Provjera datuma nastanka dokumenta i autora.

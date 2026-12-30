@@ -141,7 +141,7 @@ Izvor:
 
 Učitano je ukupno 749 PEP dokumenata.
 Iz svakog dokumenta učitani su broj, naslov, autori, status, vrsta i datum nastanka.
-Nisu pronađena nedostajuća polja niti neispravni datumi. 
+Nisu pronađena nedostajuća polja niti neispravni datumi.
 PEP 401 ima status April Fool, zbog toga je isključen iz analize.
 Za daljnju analizu preostalo je 748 PEP dokumenata.
 
@@ -272,6 +272,88 @@ Izvori:
 - [PEP 100](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0100.rst)
 - [PEP 666](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0666.rst)
 - [PEP 346](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0346.rst)
+
+### 2.4. Analiza autora
+
+Pronađeno je 370 različitih autora, čija se imena ukupno pojavljuju 1168 puta u PEP prijedlozima.
+Kod prijedloga s više autora svaki se autor broji zasebno.
+
+Autori s najviše PEP prijedloga:
+
+- Alyssa Coghlan: 53
+- Guido van Rossum: 50
+- Barry Warsaw: 45
+- Victor Stinner: 35
+- Brett Cannon: 34
+- Donald Stufft: 23
+- Petr Viktorin: 21
+- Martin von Löwis: 17
+- Steve Dower: 16
+- Mark Shannon: 15
+
+Udio najaktivnijih autora:
+
+- Top 1: 4,54 %
+- Top 5: 18,58 %
+- Top 10: 26,46 %
+
+Samo jedan PEP napisao je 201 autor (54,32 %).
+
+#### Novi autori
+
+Za svakog autora pronađena je godina nastanka njegovog prvog PEP-a.
+
+Najviše novih autora zabilježeno je 2023. godine (27),
+2025. godine (25) i 2003. godine (23).
+
+Ručnom provjerom PEP-a 248 utvrđeno je da dokument
+potječe iz 1996. godine, prije uvođenja PEP procesa.
+Zbog toga su dva autora evidentirana u 1996. godini.
+Podaci su zadržani bez promjena.
+
+Izvor:
+[PEP 248](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0248.rst)
+
+### 2.5. Promjena upravljanja Pythonom
+
+Uspoređena su dva razdoblja od sedam godina prije
+i nakon uvođenja Steering Councila.
+
+Godina 2018. izostavljena je zbog promjene upravljanja,
+a 2026. zbog nepotpunih podataka za tu godinu.
+
+#### Prije promjene (2011. - 2017.)
+
+- Broj PEP-ova: 180
+- Broj različitih autora: 104
+- Prosječan broj PEP-ova godišnje: 25,71
+- Final: 55,56 %
+- Rejected: 13,89 %
+- Withdrawn: 13,89 %
+
+#### Nakon promjene (2019. - 2025.)
+
+- Broj PEP-ova: 237
+- Broj različitih autora: 187
+- Prosječan broj PEP-ova godišnje: 33,86
+- Final: 54,85 %
+- Rejected: 12,24 %
+- Withdrawn: 7,17 %
+
+Broj prijedloga povećao se za 31,67 %, a broj
+različitih autora za 79,81 %.
+
+Udio povučenih prijedloga se smanjio, dok je udio
+prijedloga sa statusom Final ostao sličan.
+
+Statusi predstavljaju stanje na fiksiranom commitu.
+Noviji prijedlozi imali su manje vremena za završetak
+procesa.
+
+Rezultati pokazuju veće sudjelovanje autora nakon
+promjene upravljanja, ali ne dokazuju da je promjena
+upravljanja uzrokovala taj rast.
+
 
 
 ## 3. Praćenje jedne promjene
