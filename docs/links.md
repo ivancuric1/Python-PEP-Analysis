@@ -99,3 +99,78 @@
 - URL: https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0248.rst
 - Datum pristupa: 30.12.2026.
 - Svrha: Provjera datuma nastanka dokumenta i autora.
+
+## Analiza životnog ciklusa PEP-a 498
+
+- URL: https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0498.rst
+  - Datum pristupa: 31.12.2026.
+  - Svrha: pregled sadržaja i osnovnih podataka PEP-a 498.
+
+- URL: https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0215.rst
+  - Datum pristupa: 31.12.2026.
+  - Svrha: pregled ranijeg prijedloga interpolacije stringova.
+
+- URL: https://mail.python.org/pipermail/python-ideas/2015-July/034657.html
+  - Datum pristupa: 31.12.2026.
+  - Svrha: početna javna rasprava Mikea Millera.
+
+- URL: https://mail.python.org/pipermail/python-ideas/2015-July/034701.html
+  - Datum pristupa: 31.12.2026.
+  - Svrha: rasprava o sintaksi i mogućnostima f-stringova.
+
+- URL: https://mail.python.org/pipermail/python-ideas/2015-July/034729.html
+  - Datum pristupa: 31.12.2026.
+  - Svrha: rasprava o izradi formalnog PEP prijedloga.
+
+- URL: https://github.com/python/peps/commit/0405ad7da65aadc83ffeb0cbd8b97335ac61fbc9
+  - Datum pristupa: 31.12.2026.
+  - Svrha: prvi zapis PEP-a 498 u Git povijesti.
+
+- URL: https://mail.python.org/pipermail/python-dev/2015-August/141170.html
+  - Datum pristupa: 31.12.2026.
+  - Svrha: primjedbe Victora Stinnera o implementaciji.
+
+- URL: https://mail.python.org/pipermail/python-dev/2015-August/141171.html
+  - Datum pristupa: 31.12.2026.
+  - Svrha: odgovor autora na primjedbe o implementaciji.
+
+- URL: https://mail.python.org/pipermail/python-dev/2015-August/141191.html
+  - Datum pristupa: 31.12.2026.
+  - Svrha: rasprava o zanemarivanju početnih razmaka.
+
+- URL: https://mail.python.org/pipermail/python-dev/2015-August/141194.html
+  - Datum pristupa: 31.12.2026.
+  - Svrha: odgovor autora na primjedbe o razmacima.
+
+- URL: https://mail.python.org/pipermail/python-dev/2015-September/141526.html
+  - Datum pristupa: 31.12.2026.
+  - Svrha: službena odluka o prihvaćanju PEP-a 498.
+
+- URL: https://github.com/python/peps/commit/5572aeccab0873fd9aca9325ded9ee488107dcd1
+  - Datum pristupa: 31.12.2026.
+  - Svrha: provjera promjene statusa u Accepted.
+
+- URL: https://bugs.python.org/issue24965
+  - Datum pristupa: 31.12.2026.
+  - Svrha: pregled zadatka implementacije PEP-a 498.
+
+- URL: https://bugs.python.org/issue24965#msg251100
+  - Datum pristupa: 31.12.2026.
+  - Svrha: provjera unosa implementacije u CPython.
+
+- URL: https://bugs.python.org/issue24965#msg251102
+  - Datum pristupa: 31.12.2026.
+  - Svrha: provjera otvaranja zadatka za dokumentaciju
+    i sudjelovanja u pregledu koda.
+
+- URL: https://www.python.org/downloads/release/python-360/
+  - Datum pristupa: 31.12.2026.
+  - Svrha: provjera datuma objave Pythona 3.6.0.
+
+- URL: https://docs.python.org/3.6/whatsnew/3.6.html#pep-498-formatted-string-literals
+  - Datum pristupa: 31.12.2026.
+  - Svrha: potvrda dostupnosti f-stringova u Pythonu 3.6.
+
+- URL: https://github.com/python/peps/commit/e0adf8405575da6987234d03bc12a5688e97c89c
+  - Datum pristupa: 31.12.2026.
+  - Svrha: provjera promjene statusa u Final.

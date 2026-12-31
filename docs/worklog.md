@@ -355,3 +355,37 @@ ruff format .
 ruff check .
 git diff --check
 ```
+
+## 14. Analiza životnog ciklusa PEP-a 498
+
+Za detaljnu analizu životnog ciklusa odabran je PEP 498.
+
+Pregledani su PEP 498 i raniji PEP 215 na fiksiranom commitu repozitorija.
+
+Korištene naredbe:
+
+```powershell
+git --no-pager -C data/peps show e003f7d714e00bf9432f4caffe9b7f8e3a69282d:peps/pep-0498.rst | Select-Object -First 100
+
+git --no-pager -C data/peps show e003f7d714e00bf9432f4caffe9b7f8e3a69282d:peps/pep-0215.rst | Select-Object -First 80
+
+git --no-pager -C data/peps log --follow --format="COMMIT %H %as" -p -G "^Status:" e003f7d714e00bf9432f4caffe9b7f8e3a69282d -- peps/pep-0498.rst | Select-String -Pattern "^COMMIT", "^[+-]Status:"
+```
+
+Pregledom Git povijesti utvrđeni su datumi promjena statusa:
+
+- Draft: 7. kolovoza 2015.
+- Accepted: 8. rujna 2015.
+- Final: 15. travnja 2017.
+
+Pregledane su javne rasprave na mailing listama Python-ideas i Python-dev.
+
+Pronađena je službena odluka o prihvaćanju prijedloga
+te je pregledan zadatak implementacije u CPythonu.
+
+Datum objave provjeren je na službenoj stranici Pythona,
+a dostupnost f-stringova potvrđena je u dokumentaciji novih funkcionalnosti Pythona 3.6.
+
+Analizirane su uloge sudionika i napravljena je usporedba s općim PEP procesom.
+
+Rezultati analize zapisani su u trećem poglavlju datoteke docs/report.md.

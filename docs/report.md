@@ -354,8 +354,126 @@ Rezultati pokazuju veće sudjelovanje autora nakon
 promjene upravljanja, ali ne dokazuju da je promjena
 upravljanja uzrokovala taj rast.
 
+## 3. Životni ciklus - PEP 498
 
+Za analizu životnog ciklusa odabran je PEP 498 (Literal String Interpolation).
+Autor prijedloga je Eric V. Smith. Prijedlog pripada vrsti Standards Track i ima status Final.
 
-## 3. Praćenje jedne promjene
+Cilj prijedloga bio je omogućiti jednostavnije formatiranje stringova korištenjem f-stringova.
+F-stringovi omogućuju umetanje varijabli i izraza izravno unutar stringova.
+
+U raspravu su se uključili Eric V. Smith i Guido van Rossum.
+Raspravljali su o sintaksi i mogućnostima implementacije.
+Guido van Rossum je 21. srpnja 2015. potaknuo Erica da napiše formalni PEP prijedlog.
+
+PEP 498 nastao je 1. kolovoza 2015., a prvi zapis sa statusom Draft u Git repozitoriju
+zabilježen je 7. kolovoza 2015.
+
+Izvori:
+
+- [PEP 498](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0498.rst)
+- [PEP 215](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0215.rst)
+- [Početna rasprava Mikea Millera](https://mail.python.org/pipermail/python-ideas/2015-July/034657.html)
+- [Rasprava od 20. srpnja 2015.](https://mail.python.org/pipermail/python-ideas/2015-July/034701.html)
+- [Rasprava od 21. srpnja 2015.](https://mail.python.org/pipermail/python-ideas/2015-July/034729.html)
+- [Prvi zapis PEP-a 498](https://github.com/python/peps/commit/0405ad7da65aadc83ffeb0cbd8b97335ac61fbc9)
+
+### 3.2. Rasprave o prijedlogu
+
+Nakon nastanka PEP-a 498 rasprave su se nastavile na mailing listi Python-dev.
+
+Victor Stinner je 10. kolovoza 2015. iznio primjedbe
+vezane uz način implementacije i performanse f-stringova.
+Eric V. Smith objasnio je način obrade f-stringova
+i smatrao da prvo treba odlučiti o funkcionalnosti,
+a zatim o optimizaciji performansi.
+
+Victor Stinner je 11. kolovoza 2015. predložio uklanjanje
+posebnog pravila za zanemarivanje početnih razmaka unutar izraza.
+Eric je obrazložio da razmaci mogu biti korisni za poravnavanje koda.
+
+Izvori:
+
+- [Victor Stinner - rasprava o implementaciji](https://mail.python.org/pipermail/python-dev/2015-August/141170.html)
+- [Odgovor Erica V. Smitha](https://mail.python.org/pipermail/python-dev/2015-August/141171.html)
+- [Victor Stinner - rasprava o razmacima](https://mail.python.org/pipermail/python-dev/2015-August/141191.html)
+- [Odgovor Erica V. Smitha](https://mail.python.org/pipermail/python-dev/2015-August/141194.html)
+
+### 3.3. Donošenje odluke
+
+Konačnu odluku o prihvaćanju PEP-a 498 donio je
+Guido van Rossum, koji je tada imao ulogu BDFL-a.
+
+Odluka je javno objavljena 9. rujna 2015. na mailing listi Python-dev.
+Guido je prihvatio prijedlog i zahvalio autoru i ostalim sudionicima rasprave.
+
+U Git povijesti promjena statusa iz Draft u Accepted zabilježena je 8. rujna 2015.
+Od datuma nastanka prijedloga do promjene statusa prošlo je 38 dana.
+
+Izvori:
+
+- [Službena odluka o prihvaćanju PEP-a 498](https://mail.python.org/pipermail/python-dev/2015-September/141526.html)
+- [Promjena statusa u Accepted](https://github.com/python/peps/commit/5572aeccab0873fd9aca9325ded9ee488107dcd1)
+
+### 3.4. Implementacija
+
+Eric V. Smith otvorio je issue #24965 30. kolovoza 2015. za implementaciju PEP-a 498 u CPythonu.
+
+Rad na implementaciji započeo je prije službenog prihvaćanja prijedloga.
+U pregledu koda sudjelovao je Martin Panter.
+
+Implementacija je unesena u izvorni kod CPythona 19. rujna 2015., a issue je zatvoren
+sa statusom Closed i oznakom Fixed.
+
+Eric je otvorio zaseban issue #25179 za izradu dokumentacije.
+
+Izvori:
+
+- [Zadatak implementacije PEP-a 498](https://bugs.python.org/issue24965)
+- [Zapis unosa implementacije u CPython](https://bugs.python.org/issue24965#msg251100)
+- [Otvaranje zadatka za dokumentaciju](https://bugs.python.org/issue24965#msg251102)
+
+### 3.5. Objava
+
+Python 3.6.0 službeno je objavljen 23. prosinca 2016.
+U toj verziji f-stringovi postali su dostupni korisnicima.
+
+U službenoj dokumentaciji novih funkcionalnosti Pythona 3.6 naveden je PEP 498.
+Dokumentacija opisuje korištenje f-stringova i navodi Erica V. Smitha kao autora i implementatora.
+
+U Git repozitoriju promjena statusa iz Accepted u Final
+zabilježena je 15. travnja 2017., nekoliko mjeseci
+nakon službene objave Pythona 3.6.0.
+
+Izvori:
+
+- [Objava Pythona 3.6.0](https://www.python.org/downloads/release/python-360/)
+- [Nove funkcionalnosti Pythona 3.6](https://docs.python.org/3.6/whatsnew/3.6.html#pep-498-formatted-string-literals)
+- [Promjena statusa u Final](https://github.com/python/peps/commit/e0adf8405575da6987234d03bc12a5688e97c89c)
+
+### 3.6. Uloge sudionika i usporedba s općim procesom
+
+U razvoju PEP-a 498 sudjelovali su:
+
+- Mike Miller - pokretač početne rasprave.
+- Eric V. Smith - autor prijedloga i implementator.
+- Guido van Rossum - donositelj konačne odluke.
+- Victor Stinner - iznošenje tehničkih primjedbi.
+- Martin Panter - pregled koda.
+- Python zajednica - sudjelovanje u javnim raspravama.
+- Krajnji korisnici - korištenje nove funkcionalnosti.
+
+Životni ciklus PEP-a 498 uglavnom odgovara općem
+procesu opisanom u prvom poglavlju izvještaja.
+
+Prijedlog je nastao iz javne rasprave, nakon koje
+je izrađen formalni PEP dokument. Uslijedile su dodatne rasprave, prihvaćanje prijedloga,
+implementacija i objava nove funkcionalnosti.
+
+Rad na implementaciji započeo je prije službenog prihvaćanja prijedloga.
+
+Glavna razlika u odnosu na današnji proces je način donošenja konačne odluke.
+U slučaju PEP-a 498 odluku je donio BDFL, dok danas tu ovlast ima Steering Council.
+
 
 ## 4. Tumačenje
