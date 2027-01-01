@@ -19,7 +19,7 @@
 - Datum pristupa: 24.12.2026.
 - Svrha: Analiza modela upravljanja Pythonom, ovlasti
   Steering Councila i načina donošenja odluka.
-  
+
 - Ponovni pristup: 28.12.2026.
 - Dodatna svrha: Provjera autora PEP-a 13.
 
@@ -174,3 +174,9 @@
 - URL: https://github.com/python/peps/commit/e0adf8405575da6987234d03bc12a5688e97c89c
   - Datum pristupa: 31.12.2026.
   - Svrha: provjera promjene statusa u Final.
+
+  ## Transfer of power
+
+- URL: https://mail.python.org/archives/list/python-committers%40python.org/thread/GQONAGWBBFRHVRUPU7RNBM75MHKGUFJN/?sort=date
+- Datum pristupa: 01.01.2027.
+- Svrha: Provjera razloga povlačenja Guida van Rossuma s uloge BDFL-a.

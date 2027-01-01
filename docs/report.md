@@ -77,6 +77,7 @@ Izvori:
 
 - [PEP 1](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0001.rst) - Discussing a PEP, PEP Review & Resolution
 - [PEP 13](https://github.com/python/peps/blob/e003f7d714e00bf9432f4caffe9b7f8e3a69282d/peps/pep-0013.rst) - The steering council, History
+- [Guido van Rossum - Transfer of power](https://mail.python.org/archives/list/python-committers%40python.org/thread/GQONAGWBBFRHVRUPU7RNBM75MHKGUFJN/?sort=date)
 
 ### 1.3. Statusi i životni ciklus PEP prijedloga
 
@@ -162,7 +163,7 @@ Napravljene su sljedeće ispravke:
 Imena istih autora spojena su nakon provjere njihovih e-mail adresa.
 PEP 13 nema navedenog pojedinačnog autora, nego
 Pythonov razvojni tim i zajednicu. Zbog toga njegov autor nije uključen u statistiku autora.
-Broj različitih zapisa autora smanjen je s 374 na 370.
+Nakon čišćenja pronađeno je 370 različitih autora.
 Moguće je da postoje još neki različiti zapisi imena istih autora koji nisu pronađeni.
 Izvorni PEP dokumenti nisu mijenjani.
 
@@ -192,7 +193,6 @@ Analizirani su statusi 748 PEP prijedloga.
 Najviše prijedloga ima status Final, a najmanje Provisional.
 
 Odbijen je 131 prijedlog, dok je povučeno 75 prijedloga.
-Odbijenih prijedloga ima 56 više nego povučenih.
 
 ### 2.3. Analiza vremena do donošenja odluke
 
@@ -264,6 +264,8 @@ Od 597 prijedloga, za 467 je pronađen datum odluke,
 dok je 130 izostavljeno iz izračuna.
 Najviše datuma nedostaje kod prihvaćenih prijedloga,
 što može utjecati na rezultate usporedbe.
+Najmanje su pouzdani rezultati vremena do odluke jer datum
+promjene statusa ne mora odgovarati datumu stvarne odluke.
 
 Izvori:
 
@@ -340,9 +342,6 @@ a 2026. zbog nepotpunih podataka za tu godinu.
 - Rejected: 12,24 %
 - Withdrawn: 7,17 %
 
-Broj prijedloga povećao se za 31,67 %, a broj
-različitih autora za 79,81 %.
-
 Udio povučenih prijedloga se smanjio, dok je udio
 prijedloga sa statusom Final ostao sličan.
 
@@ -356,6 +355,8 @@ upravljanja uzrokovala taj rast.
 
 ## 3. Životni ciklus - PEP 498
 
+### 3.1. Nastanak prijedloga
+
 Za analizu životnog ciklusa odabran je PEP 498 (Literal String Interpolation).
 Autor prijedloga je Eric V. Smith. Prijedlog pripada vrsti Standards Track i ima status Final.
 
@@ -363,8 +364,11 @@ Cilj prijedloga bio je omogućiti jednostavnije formatiranje stringova korišten
 F-stringovi omogućuju umetanje varijabli i izraza izravno unutar stringova.
 
 U raspravu su se uključili Eric V. Smith i Guido van Rossum.
+Mike Miller je 20. srpnja 2015. na mailing listi Python-ideas
+predložio jednostavniju sintaksu za formatiranje stringova.
 Raspravljali su o sintaksi i mogućnostima implementacije.
-Guido van Rossum je 21. srpnja 2015. potaknuo Erica da napiše formalni PEP prijedlog.
+Guido van Rossum je 21. srpnja 2015. potaknuo Erica da
+napiše formalni PEP prijedlog.
 
 PEP 498 nastao je 1. kolovoza 2015., a prvi zapis sa statusom Draft u Git repozitoriju
 zabilježen je 7. kolovoza 2015.

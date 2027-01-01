@@ -130,7 +130,7 @@ git commit -m "Pin Python PEP repository commit"
 git push
 ```
 
-## 8. Analiza dionika i PEP procesa 
+## 8. Analiza dionika i PEP procesa
 
 - Proučeni su službeni dokumenti PEP 1 i PEP 13.
 - Identificirani su glavni dionici i njihove uloge.
@@ -175,7 +175,7 @@ Obje provjere uspješno su prošle.
 Pregledana je struktura PEP datoteka i njihovih zaglavlja.
 Pronađeno je ukupno 749 PEP datoteka.
 U zapisu autora i polja Resolution uočene su razlike.
-U datoteci src/parser.py implementirane su funkcije za 
+U datoteci src/parser.py implementirane su funkcije za
 učitavanja PEP datoteka i čitanje zaglavlja.
 Za dohvaćanje podataka korištene su Git naredbe ls-tree
 i show kako bi se čitali podaci iz fiksiranog commita.
@@ -392,11 +392,11 @@ Rezultati analize zapisani su u trećem poglavlju datoteke docs/report.md.
 
 ## 15. Tumačenje rezultata
 
--Dovršeno četvrto poglavlje izvještaja.
--Povezani rezultati prethodnih triju poglavlja.
--Objašnjeno donošenje odluka i sudjelovanje zajednice.
--Protumačeni rezultati prije i nakon promjene upravljanja.
--Opisana ograničenja analize.
+- Dovršeno četvrto poglavlje izvještaja.
+- Povezani rezultati prethodnih triju poglavlja.
+- Objašnjeno donošenje odluka i sudjelovanje zajednice.
+- Protumačeni rezultati prije i nakon promjene upravljanja.
+- Opisana ograničenja analize.
 
 ## 16. Testiranje na Linuxu
 
@@ -455,3 +455,8 @@ Rezultati testiranja:
 - Ruff provjere prošle su bez grešaka.
 - Git ignorira preuzete i generirane datoteke.
 - Nije bilo izmjena praćenih datoteka.
+
+## 17. Završna provjera projekta
+
+- Ponovno je kloniran i testiran projekt na Linuxu prema uputama iz README-a.
+- Dobiveni su isti rezultati analize.
