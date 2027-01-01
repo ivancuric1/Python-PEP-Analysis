@@ -475,5 +475,53 @@ Rad na implementaciji započeo je prije službenog prihvaćanja prijedloga.
 Glavna razlika u odnosu na današnji proces je način donošenja konačne odluke.
 U slučaju PEP-a 498 odluku je donio BDFL, dok danas tu ovlast ima Steering Council.
 
-
 ## 4. Tumačenje
+
+### 4.1. Raspodjela moći i donošenje odluka
+
+Prema PEP-u 1 i PEP-u 13, sudjelovanje u razvoju Pythona ne znači da svi sudionici imaju jednake ovlasti.
+Autori mogu predlagati promjene, a zajednica može sudjelovati u raspravama i iznositi primjedbe.
+Prije promjene modela upravljanja konačnu ovlast imao je BDFL. Danas tu ovlast ima Steering Council,
+koji donošenje odluka može delegirati drugim osobama ili tijelima.
+
+Primjer PEP-a 498 iz trećeg poglavlja pokazuje da je u razvoju prijedloga sudjelovalo više osoba,
+ali je konačnu odluku o prihvaćanju donio Guido van Rossum.
+Rezultati analize autora iz drugog poglavlja pokazuju da deset najaktivnijih autora čini 26,46 % ukupnih autorstava.
+Ipak, veći broj autorstava ne znači nužno i veću moć odlučivanja.
+
+Iz toga se može zaključiti da je sudjelovanje u razvoju Pythona raspoređeno među većim brojem osoba,
+dok je formalna moć odlučivanja koncentrirana među osobama i tijelima koja imaju odgovarajuće ovlasti.
+
+### 4.2. Otvorenost procesa i sudjelovanje zajednice
+
+Prema PEP-u 1, svatko može predložiti promjenu i sudjelovati u javnim raspravama.
+Primjer PEP-a 498 pokazuje da se prijedlog tijekom rasprava mijenjao na temelju povratnih informacija.
+
+Analizom je pronađeno 370 različitih autora, od kojih je 201 sudjelovao u samo jednom prijedlogu.
+To pokazuje da autorstvo nije ograničeno na malu skupinu stalnih autora.
+
+Proces je otvoren za sudjelovanje zajednice, ali konačne odluke donose ovlaštene osobe ili tijela.
+Broj autora ne pokazuje koliko je zajednica utjecala na pojedine odluke.
+
+### 4.3. Trajanje procesa
+
+Rasprave, izmjene prijedloga i donošenje odluka mogu usporiti PEP proces.
+Medijan vremena do prihvaćanja iznosi 104 dana, do odbijanja 327 dana, a do povlačenja 763 dana.
+Primjer PEP-a 498 pokazuje da rasprave i izmjene pomažu poboljšati prijedlog prije prihvaćanja.
+Rezultati pokazuju razlike u trajanju procesa, ali ne i točne razloge kašnjenja.
+
+### 4.4. Promjena modela upravljanja
+
+Guido van Rossum povukao se s uloge BDFL-a 2018. godine nakon rasprava o PEP-u 572.
+Prema PEP-u 13, novi model upravljanja temelji se na vijeću od pet članova.
+Time je odgovornost za donošenje odluka raspoređena na više osoba.
+Promjena se može protumačiti kao način smanjenja ovisnosti projekta o
+jednoj osobi i osiguravanja nastavka razvoja Pythona.
+
+### 4.5. Rezultati nakon promjene modela upravljanja
+
+Nakon promjene modela upravljanja broj prijedloga porastao je sa 180 na 237,
+a broj različitih autora sa 104 na 187. Veći broj autora i prijedloga pokazuje rast sudjelovanja,
+dok je udio prijedloga sa statusom Final ostao sličan. Rezultati su u skladu s idejom šireg sudjelovanja,
+ali ne dokazuju da je promjena modela upravljanja uzrokovala taj rast. Noviji prijedlozi imali su manje
+vremena za završetak životnog ciklusa, što također utječe na usporedbu statusa.

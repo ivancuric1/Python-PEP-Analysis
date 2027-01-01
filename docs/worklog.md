@@ -389,3 +389,11 @@ a dostupnost f-stringova potvrđena je u dokumentaciji novih funkcionalnosti Pyt
 Analizirane su uloge sudionika i napravljena je usporedba s općim PEP procesom.
 
 Rezultati analize zapisani su u trećem poglavlju datoteke docs/report.md.
+
+## 15. Tumačenje rezultata
+
+-Dovršeno četvrto poglavlje izvještaja.
+-Povezani rezultati prethodnih triju poglavlja.
+-Objašnjeno donošenje odluka i sudjelovanje zajednice.
+-Protumačeni rezultati prije i nakon promjene upravljanja.
+-Opisana ograničenja analize.
