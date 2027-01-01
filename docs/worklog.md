@@ -397,3 +397,61 @@ Rezultati analize zapisani su u trećem poglavlju datoteke docs/report.md.
 -Objašnjeno donošenje odluka i sudjelovanje zajednice.
 -Protumačeni rezultati prije i nakon promjene upravljanja.
 -Opisana ograničenja analize.
+
+## 16. Testiranje na Linuxu
+
+Projekt je testiran u Docker kontejneru na Debianu 13.4.
+
+Priprema kontejnera:
+
+```bash
+docker pull python:3.14.3-slim
+docker run -it --name pep-linux-test python:3.14.3-slim bash
+apt-get update
+apt-get install -y --no-install-recommends git ca-certificates
+```
+
+Stvaranje običnog korisnika:
+
+```bash
+useradd -m -s /bin/bash student
+su - student
+```
+
+Kloniranje projekta i instalacija ovisnosti:
+
+```bash
+git clone https://github.com/ivancuric1/Python-PEP-Analysis.git
+cd Python-PEP-Analysis
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+Kloniranje PEP repozitorija:
+
+```bash
+git clone https://github.com/python/peps.git data/peps
+git -C data/peps checkout --detach e003f7d714e00bf9432f4caffe9b7f8e3a69282d
+git -C data/peps rev-parse HEAD
+git -C data/peps rev-parse --is-shallow-repository
+```
+
+Pokretanje analize i provjera koda:
+
+```bash
+python -X utf8 src/main.py
+ruff format --check .
+ruff check .
+git diff --check
+git status
+git status --short --ignored
+```
+
+Rezultati testiranja:
+
+- Projekt je uspješno pokrenut bez root ovlasti.
+- Rezultati analize jednaki su rezultatima na Windowsu.
+- Ruff provjere prošle su bez grešaka.
+- Git ignorira preuzete i generirane datoteke.
+- Nije bilo izmjena praćenih datoteka.
